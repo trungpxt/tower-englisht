@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Bastion: Thủ Thành Tiếng Anh",
+  "description": "Game thủ thành phong cách pixel art 10 màn chơi kết hợp học từ vựng tiếng Anh Unit 7 (Mass Media) và AI & Technology, có tài khoản người chơi lưu trữ bằng file JSON trên Node.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
